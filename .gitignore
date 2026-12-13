@@ -1,0 +1,8 @@
+.env
+*.wav
+*.mp4
+*.srt
+images_resized/
+slides.mp4
+models/
+__pycache__/
