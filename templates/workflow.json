@@ -1,0 +1,12 @@
+{
+  "project": "مثال-مشروع",
+  "script": "script.txt",
+  "voice_model": "ar_JO-kareem-medium",
+  "voice_out": "voice.wav",
+  "images_dir": "images",
+  "video_size": "1080x1920",
+  "fps": 30,
+  "seconds_per_image": 5,
+  "subtitles": true,
+  "out": "final.mp4"
+}
