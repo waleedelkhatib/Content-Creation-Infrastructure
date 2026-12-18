@@ -6,3 +6,6 @@ images_resized/
 slides.mp4
 models/
 __pycache__/
+
+# عينة مصنع الريلز محفوظة في المستودع عن قصد
+!factory/examples/sample_reel.mp4

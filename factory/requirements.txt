@@ -1,0 +1,12 @@
+# مفيش أي مكتبة بايثون خارجية مطلوبة لمصنع الريلز.
+#
+# المطلوب الوحيد من بره بايثون هو FFmpeg (بنسخة فيها libass) على الـPATH.
+#
+#   Ubuntu / Debian : sudo apt install ffmpeg
+#   macOS           : brew install ffmpeg
+#   Windows         : winget install Gyan.FFmpeg
+#
+# المكتبات اللي تحت دي مش للمصنع، دي بس لو حبيت تعيد توليد أصول الريل التجريبي
+# (الصور والصوت) عن طريق factory/examples/build_demo_assets.py:
+# pillow
+# gtts
